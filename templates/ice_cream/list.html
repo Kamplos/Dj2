@@ -9,8 +9,7 @@
       <li>
         <h3>{{ ice_cream.title }}</h3>
         <p>{{ ice_cream.description }}</p>        
-        <!-- тут должна быть ссылка на подробную информацию о мороженом 
-        Текст на ссылке: Подробнее -->
+        <a href="{% url 'ice_cream:ice_cream_detail' pk=ice_cream.id %}">Подробнее</a>
       </li>
       {% if not forloop.last %}
         <hr>

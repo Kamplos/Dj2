@@ -1,0 +1,19 @@
+```
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django specific
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*
+```
